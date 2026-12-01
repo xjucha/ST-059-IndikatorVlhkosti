@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "04 Implementation"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Stav implementácie a odkazy na prvé experimenty a postupy."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [sdlc, implementacia, esp32]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -133,9 +133,9 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-059-IndikatorVlhkosti -->
 
-# # 04 Implementation
+# 04 – Implementácia
 
-Realizácia návrhu – kód, konfigurácia, pipeline.
+Autor nainštaloval a nastavil Arduino IDE, overil komunikáciu a nahrávanie do ESP32, zapojil externú LED a následne aj senzor. E01 a E02 sú samostatné testy, nie hotový firmvér. Podrobnosti: [štruktúra kódu](./code-structure.md), [nastavenie](./setup-instructions.md), [výsledky experimentov](../05-Testing/test-results.md) a [návod pre začiatočníkov](../../../students/knowledge-contribution/tutorial/index.md).
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

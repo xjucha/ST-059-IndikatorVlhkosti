@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "01.D1 Management"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Riadenie projektu a odkazy na rozhodnutia, pracovné aktivity a overenie."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [7ds, management, projekt]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -133,9 +133,9 @@ fm_reserved2: ""
 
 <!-- SDLC_INSTANCE_ID: ST-059-IndikatorVlhkosti -->
 
-# D2 – Motivation
+# D1 – Management
 
-Stakeholderi, dôvody a dopady.
+K 1. 12. 2026 sú komponenty doručené a prebehli úvodné experimenty E01/E02. Podrobnosti o postupe sú v [evidencii činností](./05.WorkActivitiesEvidence/index.md), rozhodnutia v [prehľade](./04.Decisions/index.md) a výsledky v [SDLC testoch](../../sdlc/05-Testing/test-results.md). Kalibrácia a batériové napájanie zostávajú otvorené.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

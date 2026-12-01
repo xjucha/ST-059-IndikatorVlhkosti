@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-24"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "inprogress"
@@ -137,7 +137,7 @@ fm_reserved2: ""
 
 ## Predbežný návrh
 
-Pôvodná predstava autora je senzor v pôde s blikajúcou LED. Konkrétna kombinácia senzora, ESP32, batérie a krytu sa rozpracúva na základe konzultácií s AI. Technické zapojenie, funkčnosť a rozmery zatiaľ nie sú prakticky overené; podrobnosti sú v [SDLC návrhu](../../sdlc/03-Design/index.md) a [blokovej architektúre](../../sdlc/03-Design/architecture-diagram.md).
+Pôvodná predstava autora je senzor v pôde s blikajúcou LED. Konkrétna kombinácia senzora, ESP32, batérie a krytu sa rozpracúva na základe konzultácií s AI. Autor už overil blikanie LED a čítanie ADC na skúšobnom zapojení; finálna funkcia a rozmery zatiaľ nie sú overené; podrobnosti sú v [SDLC návrhu](../../sdlc/03-Design/index.md) a [blokovej architektúre](../../sdlc/03-Design/architecture-diagram.md).
 
 Jednoduchú výmenu senzora navrhla AI ako možné zlepšenie opraviteľnosti. Ide o voliteľnú konštrukčnú možnosť; o jej realizácii sa rozhodne pri návrhu krytu a fyzickej montáži. Mobilná aplikácia je takisto voliteľná a zatiaľ neoverená. Dôvody a alternatívy sú v [prehľade rozhodnutí](../01.D1-Management/04.Decisions/index.md).
 

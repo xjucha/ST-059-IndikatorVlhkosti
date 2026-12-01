@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "setup instructions"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Príprava Arduino IDE a postup spustenia testovacích sketchov."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [sdlc, nastavenie, arduino]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,7 @@ fm_reserved2: ""
 
 # ⚙️ Setup Instructions
 
-Kroky na spustenie projektu lokálne (prerequisites, príkazy, env).
+Arduino IDE je podľa autora nainštalované a komunikácia aj nahrávanie fungovali. Presné verzie IDE, ESP32 balíka, názov vybranej dosky a COM port nie sú zaznamenané. Testovací sketch otvor v Arduino IDE, zvoľ zodpovedajúcu dosku a port a nahraj cez dátový USB-C kábel. Pre E02 nastav Serial Monitor na 115200 baud. Pri odlišnej konfigurácii sa riaď [návodom výrobcu](https://wiki.dfrobot.com/dfr0654-f/docs/24687). [Podrobný postup](../../../students/knowledge-contribution/tutorial/index.md).
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

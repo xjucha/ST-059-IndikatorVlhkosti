@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-24"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "inprogress"
@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # 01 – Požiadavky
 
-**Stav:** návrh pred doručením a otestovaním komponentov.
+**Stav:** komponenty doručené; základné testy LED a čítania senzora prebehli. Požiadavky finálneho prototypu zostávajú navrhované.
 
 Cieľom je indikátor pre majiteľa izbovej rastliny, ktorý po vložení do existujúceho kvetináča upozorní na suchú pôdu bez pravidelného ručného čítania hodnoty.
 

@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-24"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "inprogress"
@@ -140,6 +140,8 @@ fm_reserved2: ""
 Často zabúdam polievať izbové rastliny, najmä keď rodičia na dlhší čas odídu a starostlivosť o rastliny zostane na mne. Samotné polievanie mi nerobí problém; ťažké je spomenúť si v správnom čase. Chcel som preto zariadenie, ktoré by som vedel prakticky používať aj po skončení semestrálneho projektu.
 
 Pôvodne som si predstavoval malé zariadenie zasunuté do pôdy, ktoré pri suchu bliká LED diódou. Zariadenie v mojej izbe by mi zároveň pripomenulo skontrolovať ostatné rastliny v domácnosti. Jeden senzor však meria iba pôdu, v ktorej je vložený; o vlhkosti ostatných kvetináčov nič nevypovedá.
+
+Pre zákazníka má byť prínosom vizuálne pripomenutie bez potreby pravidelne odčítať manuálny merač; prenosnosť a nabíjanie sú plánované a estetika 3D krytu je cieľ návrhu. Ekonomická dostupnosť je cieľ, nie dokázaná výhoda. Základný [marketingový pohľad](../../q12/01.ProductServiceLifeCycle/01.Marketing/index.md) rozlišuje funkcie a prínosy.
 
 Rozhodol som sa pre indikátor namiesto automatickej závlahy, pretože nepotrebujem automatizovať samotné polievanie a chcem cenovo dostupný, časovo zvládnuteľný projekt. Zariadenie chcem podľa potreby prenášať medzi existujúcimi kvetináčmi. Univerzálnosť neznamená rovnakú hranicu pre všetky rastliny a pôdy; pri presune môže byť potrebná opätovná kalibrácia.
 

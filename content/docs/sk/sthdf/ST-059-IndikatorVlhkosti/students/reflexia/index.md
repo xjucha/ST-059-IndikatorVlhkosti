@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "reflexia"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Priebežná reflexia učenia a prvých skúseností s elektronikou."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [sthdf, reflexia, ucenie]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -134,6 +134,14 @@ fm_reserved2: ""
 <!-- SDLC_INSTANCE_ID: ST-059-IndikatorVlhkosti -->
 
 # 🪞 Reflexia a spätná väzba
+
+## Priebežná reflexia k 1. 12. 2026
+
+Na začiatku som nemal praktickú skúsenosť s mikrokontrolérmi a návrhom elektroniky, hoci som na strednej škole získal základy spájkovania. S pomocou konzultácií AI som sa oboznámil s kontaktným poľom, vodičmi, rezistorom a polaritou LED. Sám som zapojil externú LED a senzor, nahral skúšobné programy a pozoroval ich výsledky. Dokážem zatiaľ čítať surové hodnoty senzora; ešte neviem z nich bez kalibrácie určiť percentá ani vhodnú hranicu.
+
+Táto reflexia je priebežná, nie záverečné hodnotenie. [Východiskové znalosti](../../projects/7ds/03.D3-Analysis/index.md), [výsledky pokusov](../../projects/sdlc/05-Testing/test-results.md) a [evidencia AI](../../projects/7ds/01.D1-Management/05.WorkActivitiesEvidence/ai-spolupraca.md).
+
+## Otázky na neskoršie doplnenie
 
 1. Čo bolo pre teba v tomto predmete/úlohe najľahšie?
 2. Čo bolo najťažšie a prečo?

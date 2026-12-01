@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "test results"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Zapojenie a pozorované výsledky prvých experimentov s LED a senzorom."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [sdlc, testy, merania, esp32]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,19 @@ fm_reserved2: ""
 
 # 📊 Test Results
 
-Zhrnutie výsledkov testovania (reporty, screenshoty, metriky).
+## Experiment E01 – externá LED
+
+**Cieľ:** overiť nahrávanie programu a ovládanie externej LED. Autor použil USB-C napájanie, kontaktné pole, dva M–M vodiče, LED a 220 Ω. Zapojenie: D6/GPIO14 → a5; rezistor d5–d8; anóda LED c8, katóda c10; GND → a10. Bočné lišty neboli použité.
+
+**Pozorovanie autora:** LED blikala jednu sekundu zapnutá a jednu sekundu vypnutá. Sketch: `project/firmware/experiments/E01_LED/E01_LED.ino`.
+
+## Experiment E02 – čítanie senzora
+
+Senzor V1.2: GND → GND, VCC → 3V3, AOUT → A0/GPIO36; dodaný kábel a M–M vodiče. LED z E01 zostala zapojená. Autor úspešne čítal analógové hodnoty cez Serial Monitor pri 115200 baud. Blikanie LED nezávisí od nameranej hodnoty; program však používa blokujúce `delay()` a čítanie senzora a blikanie nevykonáva nezávislými časovačmi.
+
+Zaznamenané surové ADC hodnoty: **2545, 2533, 2539, 2540, 2545**. Priemer **2540,4**, minimum **2533**, maximum **2545**, rozpätie **12**. Údaje sú uložené v `project/evidence/measurements/E02_adc.csv` a sketch v `project/firmware/experiments/E02_sensor/E02_sensor.ino`.
+
+**Obmedzenie:** podmienky piatich hodnôt musí autor potvrdiť; meranie vo vzduchu je len predbežná interpretácia. Senzor bol tiež prvýkrát umiestnený do pôdy, ale hodnoty z pôdy neboli dodané. Hodnoty nie sú percentá. Kalibrácia, suchá hranica a riadenie LED podľa vlhkosti nie sú dokončené. Fotografia a screenshoty sa doplnia po dodaní autorom.
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

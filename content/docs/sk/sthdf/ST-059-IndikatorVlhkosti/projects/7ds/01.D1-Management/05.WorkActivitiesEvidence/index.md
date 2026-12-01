@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "05.WorkActivitiesEvidence"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Priebežná evidencia činností, lokálneho náhľadu a prvých experimentov."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [7ds, evidencia, postup]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -134,6 +134,12 @@ fm_reserved2: ""
 <!-- SDLC_INSTANCE_ID: ST-059-IndikatorVlhkosti -->
 
 # Work Activities Evidence
+
+## Stav k 1. 12. 2026 – prvé experimenty
+
+Komponenty z Techfun.sk boli doručené. Autor nainštaloval a nastavil Arduino IDE, overil komunikáciu a nahrávanie do ESP32, oboznámil sa s kontaktným poľom, vodičmi, rezistormi a polaritou LED. Sám zapojil a otestoval externú LED (E01), pripojil senzor a čítal hodnoty cez Serial Monitor (E02); senzor prvýkrát umiestnil do pôdy.
+
+Presné výsledky, zapojenie a otvorené podmienky merania sú v [zázname experimentov](../../../sdlc/05-Testing/test-results.md). [Evidencia AI](./ai-spolupraca.md) rozlišuje konzultácie a zásahy do repozitára. Fotografie a screenshoty autor dodá samostatne. Ide o záznam stavu k uvedenému dátumu, nie o tvrdenie, že všetky činnosti prebehli práve v tento deň.
 
 ## 24. 11. 2026 – Lokálny náhľad dokumentácie KNIFES
 

@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "06.D6 Verification Testing"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Overenie externého LED obvodu a čítania senzora vlhkosti."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [7ds, experimenty, testovanie]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,12 @@ fm_reserved2: ""
 
 # D6 – Verification & Testing
 
-Overenie kvality a testovanie.
+## Skutočne vykonané experimenty
+
+- **E01 – LED:** autor pozoroval striedanie jednej sekundy zapnutia a jednej sekundy vypnutia.
+- **E02 – senzor:** autor úspešne čítal hodnoty cez Serial Monitor. Päť zaznamenaných surových ADC hodnôt je 2545, 2533, 2539, 2540 a 2545; ich presné podmienky ešte treba potvrdiť. Hodnoty z pôdy zatiaľ neboli dodané.
+
+[Testovacie výsledky](../../sdlc/05-Testing/test-results.md) obsahujú zapojenie, štatistiku a cesty k sketchom a údajom. [Postup realizácie](../05.D5-Implementation/index.md) opisuje aj otázky a učenie. Kalibrácia, suchá hranica a riadenie LED podľa vlhkosti ešte neboli overené.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

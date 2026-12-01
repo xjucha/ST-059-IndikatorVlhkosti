@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-24"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "inprogress"
@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # Štúdia uskutočniteľnosti
 
-**Stav:** komponenty objednané 24. 11. 2026, čaká sa na doručenie; výsledky merania a celkové náklady na dokončenie zatiaľ nie sú známe.
+**Stav k 1. 12. 2026:** komponenty doručené; základné testy LED a senzora prebehli. Celkové náklady na dokončenie a výdrž zatiaľ nie sú známe.
 
 ## Technická
 
@@ -148,14 +148,14 @@ Hodnota objednávky vrátane dopravy je 33,89 €. Náklady na 3D tlač a prípa
 
 ## Rozpočet objednávky
 
-Dodávateľ: Techfun.sk. Dátum objednávky: 24. 11. 2026. Stav: objednané, čaká sa na doručenie. Ceny sú podľa údajov o objednávke.
+Dodávateľ: Techfun.sk. Dátum objednávky: 24. 11. 2026. Stav: doručené. Ceny sú podľa údajov o objednávke.
 
 | Objednaná položka | Množstvo | Jednotková cena | Celkom |
 |---|---:|---:|---:|
 | FireBeetle 2 ESP32-E DFR0654-F s pinmi | 1 ks | 15,30 € | 15,30 € |
 | Li-Pol 103450, 2000 mAh, s ochranným obvodom | 1 ks | 4,80 € | 4,80 € |
 | Kapacitný senzor V1.2 | 2 ks | 1,50 € | 3,00 € |
-| Rezistor/LED kit | 1 ks | 4,90 € | 4,90 € |
+| Rezistor/LED kit vrátane 400-bodového kontaktného poľa | 1 ks | 4,90 € | 4,90 € |
 | Dupont F-F, 40 ks, 10 cm | 1 balenie | 1,45 € | 1,45 € |
 | Dupont M-F, 40 ks, 10 cm | 1 balenie | 1,45 € | 1,45 € |
 | **Medzisúčet tovaru** | | | **30,90 €** |
@@ -164,17 +164,19 @@ Dodávateľ: Techfun.sk. Dátum objednávky: 24. 11. 2026. Stav: objednané, ča
 
 Zahrnutá DPH je 6,34 €; k celkovej cene sa už nepripočítava. Jeden senzor je určený pre prototyp a druhý ako rezerva alebo na porovnávacie merania.
 
+Objednávka 33,89 € zahŕňa materiál aj pomôcky na prototypovanie, vrátane kontaktného poľa a rezervného senzora. Samostatný súčet iba za spotrebované prototypovacie diely a ďalšie použité pomôcky zatiaľ nie je známy; náklady na skúšobnú tlač a dodatočný montážny materiál sa ešte doplnia. Tieto položky nepripočítavame druhýkrát k cene objednávky.
+
 ## Predpokladaná cena jedného zariadenia
 
-Doska, batéria a jeden senzor tvoria známu časť **21,60 €** (15,30 + 4,80 + 1,50 €). Nie je to úplná výrobná cena: podiel LED, rezistora a vodičov zo zakúpených sád, 3D tlač a prípadný ďalší montážny materiál ešte nie sú vyčíslené. Rezervný senzor, nevyužitý obsah sád a vývojové pomôcky nie sú automaticky nákladom jedného hotového kusu. Doprava je súčasťou objednávky; jej prípadné priradenie na kus nie je určené. Breadboard a USB-C dátový kábel sú plánované vývojové pomôcky, v tejto objednávke nie sú uvedené.
+Doska, batéria a jeden senzor tvoria známu časť **21,60 €** (15,30 + 4,80 + 1,50 €). Nie je to úplná výrobná cena: podiel LED, rezistora a vodičov zo zakúpených sád, 3D tlač a prípadný ďalší montážny materiál ešte nie sú vyčíslené. Rezervný senzor, nevyužitý obsah sád a vývojové pomôcky nie sú automaticky nákladom jedného hotového kusu. Doprava je súčasťou objednávky; jej prípadné priradenie na kus nie je určené. Kontaktné pole je zahrnuté v kite a používa sa pri prototypovaní; USB-C dátový kábel je použitá vývojová pomôcka, v uvedenej objednávke nie je uvedený.
 
 ## Organizačná
 
-Projekt realizuje jeden študent. Závisí od doručenia dielov, prístupu k 3D tlači a času na montáž, kalibráciu a testovanie. Predbežný rozsah zostáva bez mobilnej aplikácie.
+Projekt realizuje jeden študent. Závisí od prístupu k 3D tlači a času na montáž, kalibráciu a testovanie. Predbežný rozsah zostáva bez mobilnej aplikácie.
 
 ## Záver
 
-Pokračovať jednoduchým prototypom na breadboarde. O konečnej realizovateľnosti, výdrži a nákladoch rozhodnú až overenie komponentov a skúšky.
+Pokračovať v skúšaní prototypu na breadboarde. O konečnej realizovateľnosti, výdrži a nákladoch rozhodnú až overenie komponentov a skúšky.
 
 ---
 **Navigácia:** [⬆️ Späť](./index.md) · [🏠 Prehľad](../index.md)

@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "knowledge contribution"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Doplnkový vzdelávací materiál o ESP32 a úvodných experimentoch."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [sthdf, znalosti, esp32]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -138,6 +138,10 @@ fm_reserved2: ""
 Toto deliverable je v systéme reprezentované ako **KNIFE** — samostatný
 príspevok so štandardnou KNIFE štruktúrou (účel, princíp, aplikácia,
 detailný článok, tipy, hodnota).
+
+## Doplnkový vzdelávací materiál
+
+[Začíname s ESP32, LED a senzorom vlhkosti](./tutorial/index.md) je rozpracovaný doplnkový návod k experimentom E01/E02. Obsahuje ilustračné schémy vytvorené s pomocou AI a odkazy na výrobcu; kalibrácia sa pripravuje. Samostatný výstup s týmto názvom nie je potvrdenou požiadavkou vyučujúceho. [Pracovný postup a učenie autora](../../projects/7ds/05.D5-Implementation/index.md) sú zachytené v D5. Formu Knowledge Contribution podľa kurzu ešte treba overiť.
 
 ## 🔖 Názov a stručný popis
 - Téma, ktorou prispievam

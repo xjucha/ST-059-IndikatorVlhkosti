@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "01.Marketing"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Zákaznícka potreba, zamýšľaná hodnota a marketingové obmedzenia prototypu."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [q12, marketing, zakaznik]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,18 @@ fm_reserved2: ""
 
 # 01. Marketing
 
-Krátky opis účelu kapitoly (1–3 vety).
+## Základný marketingový pohľad
+
+Presná školská definícia top-level marketingu zatiaľ nie je overená; tento text je pracovný pohľad bez zákazníckeho prieskumu či údajov o predaji.
+
+| Potreba a funkcia | Zamýšľaný prínos |
+|---|---|
+| Majiteľ izbových rastlín zabúda kontrolovať vlhkosť. | LED má automaticky pripomenúť kontrolu a zálievku. |
+| Prenosný senzor v existujúcom kvetináči. | Netreba kupovať špeciálny kvetináč; jedno zariadenie meria naraz iba jeden kvetináč, po presune môže vyžadovať kalibráciu. |
+| Nabíjateľná batéria, jednoduchá obsluha, estetický 3D kryt. | Zamýšľané pohodlie a prijateľný vzhľad; funkčnosť a výdrž ešte nie sú overené. |
+| Mobilné upozornenie. | Možné upozornenie mimo miestnosti; voliteľné a neoverené. |
+
+Manuálne merače vyžadujú odpočet, automatické indikátory môžu upozorňovať LED a inteligentné kvetináče predstavujú ďalší typ riešenia. Konkrétne doložené produkty sú v [analýze konkurencie](../../../sdlc/02-Analysis/index.md); výhody inteligentných kvetináčov tu zatiaľ nie sú overené. Cenová dostupnosť je cieľ, nie dokázaná konkurenčná výhoda; [rozpočet](../../../sdlc/02-Analysis/feasibility-study.md) nie je finálnou cenou výrobku.
 
 
 ## Vrstvy

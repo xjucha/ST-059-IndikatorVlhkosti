@@ -32,7 +32,7 @@ locale: "sk"
 
 # Lifecycle
 created: "2026-10-27 17:40"
-modified: "2026-11-24"
+modified: "2026-12-01"
 status: "inprogress"
 privacy: "public"
 
@@ -121,7 +121,7 @@ Predpokladané technológie:
 - Li-Pol 103450, označenie 3,7 V a 2000 mAh, s konektorom PH2.0 – vybrané batériové napájanie.
 - FreeCAD a 3D tlač – plánovaný návrh a výroba krytu.
 
-Elektronické komponenty boli objednané 24. 11. 2026 z Techfun.sk; čaká sa na doručenie. Objednané sú dva senzory: jeden pre prototyp, druhý ako rezerva alebo na porovnávacie merania. Kompatibilita batérie, polarita konektora, nabíjací prúd a funkčnosť elektroniky neboli fyzicky overené. Parametre konkrétnych kusov, napätie senzora a kompatibilitu vstupu treba pred zapojením overiť. Predbežné intervaly merania 15 minút a blikania 10 sekúnd sa overia pri vývoji.
+Elektronické komponenty objednané 24. 11. 2026 z Techfun.sk boli doručené. Objednané sú dva senzory: jeden pre prototyp, druhý ako rezerva alebo na porovnávacie merania. Kompatibilita batérie, polarita konektora a nabíjací prúd neboli fyzicky overené; batéria nebola pripojená. Autor overil blikanie LED a čítanie senzora cez Serial Monitor, nie však finálnu funkciu. Parametre konkrétnych kusov, napätie senzora a kompatibilitu vstupu treba pred zapojením overiť. Predbežné intervaly merania 15 minút a blikania 10 sekúnd sa overia pri vývoji.
 
 ### 6️⃣ Projektový plán
 
@@ -131,10 +131,10 @@ Elektronické komponenty boli objednané 24. 11. 2026 z Techfun.sk; čaká sa na
 
 **Hlavné míľniky:**
 
-- [ ] Príprava – komponenty sú objednané; čaká sa na doručenie a overenie kompatibility.
+- [ ] Príprava – komponenty boli doručené; kompatibilita batérie čaká na overenie.
 - [ ] Návrh – vznikol koncepčný návrh; detailné zapojenie a CAD model krytu ešte nie sú hotové.
-- [ ] Implementácia – čaká sa na komponenty; programovanie a výroba prototypu sa nezačali.
-- [ ] Testovanie – scenáre sú pripravené; merania a overenie signalizácie ešte neprebehli.
+- [ ] Implementácia – autor nahral testovacie sketche a zapojil LED aj senzor; finálny firmvér a kryt ešte neexistujú.
+- [ ] Testovanie – prebehli úvodné testy blikania LED a čítania ADC; kalibrácia a signalizácia podľa vlhkosti čakajú na overenie.
 - [ ] Prezentácia – Project Summary je predbežne vypracovaný; výsledky a obhajoba zatiaľ neexistujú.
 
 #### 📅 Míľniky a výstupy
@@ -155,6 +155,8 @@ Elektronické komponenty boli objednané 24. 11. 2026 z Techfun.sk; čaká sa na
 **Problém zákazníka:** Používateľ nemusí vedieť, kedy rastlina potrebuje poliať, alebo zabúda pravidelne kontrolovať vlhkosť pôdy.
 
 **Hodnota riešenia:**
+
+Zamýšľané automatické blikanie má zákazníkovi pripomenúť kontrolu pôdy. Jedno zariadenie meria naraz iba jeden kvetináč; cenová dostupnosť a estetický kryt sú ciele, nie overená výhoda. [Marketingový pohľad](../../projects/q12/01.ProductServiceLifeCycle/01.Marketing/index.md).
 
 - Automatické upozornenie bez potreby manuálnej kontroly.
 - Použitie v existujúcom kvetináči.
@@ -212,7 +214,7 @@ Projekt bude využívať poznatky z oblasti mikrokontrolérov, senzorov, paramet
 
 Od projektu očakávam získanie praktických skúseností s návrhom jednoduchého elektronického zariadenia, programovaním mikrokontroléra, 3D modelovaním a dokumentovaním výrobného procesu.
 
-Komponenty sú objednané a čaká sa na ich doručenie. Najbližšími krokmi sú overenie kompatibility, návrh zapojenia a vytvorenie prvého funkčného prototypu.
+Komponenty sú doručené. Najbližšími krokmi sú potvrdenie podmienok merania, kalibrácia senzora a overenie kompatibility batérie.
 
 Upozornenie LED nemusím vidieť z inej miestnosti, preto zvažujem aj mobilnú aplikáciu s upozornením a prípadným nastavením hranice. Dosah komunikácie, realizovateľnosť a upozornenia na pozadí zatiaľ nie sú overené. Aplikácia ani ďalšie rozšírenia nie sú súčasťou základného rozsahu projektu. Podrobnejšia [motivácia](../../projects/7ds/02.D2-Motivation/index.md) a [rozhodnutia](../../projects/7ds/01.D1-Management/04.Decisions/index.md) zachytávajú pôvod návrhov.
 

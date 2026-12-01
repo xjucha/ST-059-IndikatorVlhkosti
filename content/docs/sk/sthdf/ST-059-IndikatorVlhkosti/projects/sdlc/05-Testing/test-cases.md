@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-24"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "inprogress"
@@ -136,7 +136,7 @@ fm_reserved2: ""
 
 # Testovacie prípady
 
-**Stav: plánované; žiadny test sa zatiaľ neuskutočnil.** Postupy, hranice a podmienky sa spresnia po doručení dielov. Výsledky a dátumy patria do [test-results.md](./test-results.md), nie do tejto tabuľky.
+**Stav:** nasledujúce testy finálneho prototypu sú plánované. Úvodné experimenty E01/E02 už prebehli a sú opísané v [test-results.md](./test-results.md); nenahrádzajú celé overenie podľa tejto tabuľky. Postupy, hranice a podmienky sa ešte spresnia.
 
 | ID | Postup | Očakávaný výsledok |
 |---|---|---|

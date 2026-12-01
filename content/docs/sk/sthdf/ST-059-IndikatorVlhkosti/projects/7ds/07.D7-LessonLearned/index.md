@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "07.D7 LessonLearned"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Priebežné znalosti získané pri zapájaní a skúšaní ESP32."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [7ds, znalosti, elektronika]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,7 @@ fm_reserved2: ""
 
 # D7 – Lessons Learned
 
-Získané poznatky a odporúčania.
+Autor sa prakticky oboznámil s kontaktným poľom, vodičmi, polaritou LED, nahrávaním programu a čítaním ADC; fyzické úkony vykonal sám s pomocou konzultácií AI. Východiskové znalosti sú v [D3](../03.D3-Analysis/index.md), priebežná osobná reflexia v [študentskej časti](../../../students/reflexia/index.md). Suchú hranicu nemožno určiť z nepotvrdených podmienok jediného súboru hodnôt.
 
 ---
 **Navigation:** [⬆️ Up](../index.md) · [🏠 Home](../index.md)

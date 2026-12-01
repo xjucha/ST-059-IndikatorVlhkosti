@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-24"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "inprogress"
@@ -141,7 +141,7 @@ Pred začiatkom projektu som nemal praktické skúsenosti s programovaním mikro
 
 ## Východiská a hranice analýzy
 
-Na začiatku som mal iba základnú predstavu o zariadení. Konkrétne technické možnosti a komponenty som začal skúmať konzultáciami s AI. Vlastné nápady a rozhodnutia, návrhy AI a spoločne diskutované riešenia sú rozlíšené v [prehľade rozhodnutí](../01.D1-Management/04.Decisions/index.md); žiadny z nich sa tým nestáva fyzicky overeným výsledkom. AI využívam aj pri práci s Gitom, dokumentáciou a príprave programového vybavenia; firmware zatiaľ nebol implementovaný.
+Na začiatku som mal iba základnú predstavu o zariadení. Konkrétne technické možnosti a komponenty som začal skúmať konzultáciami s AI. Vlastné nápady a rozhodnutia, návrhy AI a spoločne diskutované riešenia sú rozlíšené v [prehľade rozhodnutí](../01.D1-Management/04.Decisions/index.md); žiadny z nich sa tým nestáva fyzicky overeným výsledkom. AI využívam aj pri práci s Gitom, dokumentáciou a príprave programového vybavenia; existujú dva testovacie sketche, finálny firmware zatiaľ nebol implementovaný. [Evidencia konzultácií](../01.D1-Management/05.WorkActivitiesEvidence/ai-spolupraca.md).
 
 Analýza produktov nasledovala po výbere témy. Jej zdroje a obmedzenia sú v [SDLC analýze](../../sdlc/02-Analysis/index.md); rozpočet a technické riziká sú v [štúdii uskutočniteľnosti](../../sdlc/02-Analysis/feasibility-study.md).
 

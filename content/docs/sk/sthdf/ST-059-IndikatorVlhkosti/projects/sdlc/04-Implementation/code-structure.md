@@ -26,17 +26,17 @@ dao: "sthdf"
 title: "code structure"
 
 # Krátky popis – dopĺňa používateľ (voliteľné)
-description: "{{DESCRIPTION}}"
+description: "Umiestnenie testovacích Arduino sketchov a nameraných údajov."
 
 
 # 👥 AUTHORSHIP ------------------------------------------------------
 
 # Hlavný autor – z globálneho configu
-author: "Roman Kazicka"
+author: "Tomáš Jucha"
 
 # Zoznam autorov – generuje skript
 authors:
-  - "Roman Kazicka"
+  - "Tomáš Jucha"
 
 
 # 🗂 CLASSIFICATION ---------------------------------------------------
@@ -56,7 +56,7 @@ priority: ""
 #   - účel: tutorial, guide, pattern, case-study
 #   - téma: git, backup, ai, communication
 #   - úroveň: beginner, intermediate, advanced
-tags: []
+tags: [sdlc, kod, experimenty]
 
 
 # 🌍 LOCALIZATION -----------------------------------------------------
@@ -71,10 +71,10 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-10-27 17:40"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
-status: "backlog"
+status: "inprogress"
 
 # Viditeľnosť – default "public"
 privacy: "public"
@@ -135,7 +135,12 @@ fm_reserved2: ""
 
 # 🧩 Code Structure
 
-Katalóg modulov/komponentov, adresárová štruktúra a konvencie.
+V koreni repozitára sú dva samostatné Arduino sketche:
+
+- `project/firmware/experiments/E01_LED/E01_LED.ino` – bliká externou LED.
+- `project/firmware/experiments/E02_sensor/E02_sensor.ino` – číta ADC a bliká LED bez závislosti od nameranej hodnoty; používa blokujúce `delay()`, nie nezávislé časovače.
+
+Surové údaje E02 sú v `project/evidence/measurements/E02_adc.csv`. Súbory nie sú finálnym firmvérom; ten ešte neexistuje. [Výsledky a zapojenie](../05-Testing/test-results.md).
 
 ---
 **Navigation:** [⬆️ Up](./index.md) · [🏠 Home](../index.md)

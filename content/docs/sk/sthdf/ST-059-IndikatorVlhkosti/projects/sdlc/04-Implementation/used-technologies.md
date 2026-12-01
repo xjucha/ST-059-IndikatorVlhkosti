@@ -71,7 +71,7 @@ locale: "sk"
 created: "2026-10-27 17:40"
 
 # Dátum poslednej úpravy – dopĺňa človek
-modified: "2026-11-24"
+modified: "2026-12-01"
 
 # Stav dokumentu – default "backlog"
 status: "inprogress"
@@ -136,17 +136,17 @@ fm_reserved2: ""
 
 # Použité a plánované technológie
 
-**Stav k 24. 11. 2026:** uvedené komponenty sú objednané z Techfun.sk a čaká sa na doručenie; implementácia a fyzické overenie zatiaľ neprebehli.
+**Stav k 1. 12. 2026:** komponenty z Techfun.sk sú doručené; autor otestoval LED a čítanie senzora. Batéria zatiaľ pripojená nebola.
 
 | Technológia alebo diel | Plánované použitie |
 |---|---|
-| DFRobot FireBeetle 2 ESP32-E DFR0654-F s pinmi | Objednaný 1 ks na riadenie a odčítanie senzora; doska má USB-C a nabíjací obvod. [Dokumentácia výrobcu](https://wiki.dfrobot.com/dfr0654/). |
-| Kapacitný senzor vlhkosti pôdy V1.2 | Objednané 2 ks: jeden pre prototyp, druhý ako rezerva alebo na porovnávacie merania; vlastnosti treba overiť. |
-| Li-Pol 103450, označenie 3,7 V / 2000 mAh, PH2.0 | Objednaný 1 ks s ochranným obvodom; polaritu, nabíjací prúd a kompatibilitu treba fyzicky overiť pred pripojením. |
-| Rezistor/LED kit | Objednaná 1 sada; červená LED a rezistor 220 Ω sú plánované na signalizáciu, obsah a zapojenie treba overiť. |
-| Dupont vodiče | Objednané 1 balenie F-F a 1 balenie M-F, každé 40 ks s dĺžkou 10 cm; na vývoj a skúšky. |
-| Breadboard a USB-C dátový kábel | Plánované vývojové pomôcky; v uvedenej objednávke nie sú. Breadboard nie je plánovanou súčasťou finálnej montáže. |
-| Arduino IDE, C/C++ | Plánované vývojové prostredie a jazyk firmware. |
+| DFRobot FireBeetle 2 ESP32-E DFR0654-F s pinmi | Doručený 1 ks; použitý v E01/E02 na riadenie a odčítanie senzora; doska má USB-C a nabíjací obvod. [Dokumentácia výrobcu](https://wiki.dfrobot.com/dfr0654/). |
+| Kapacitný senzor vlhkosti pôdy V1.2 | Doručené 2 ks: jeden pre prototyp, druhý ako rezerva alebo na porovnávacie merania; vlastnosti treba overiť. |
+| Li-Pol 103450, označenie 3,7 V / 2000 mAh, PH2.0 | Doručený 1 ks s ochranným obvodom; polaritu, nabíjací prúd a kompatibilitu treba fyzicky overiť pred pripojením. |
+| Rezistor/LED kit | Doručená 1 sada vrátane 400-bodového kontaktného poľa; červená LED a 220 Ω boli použité v E01. |
+| Dupont vodiče | Doručené 1 balenie F-F a 1 balenie M-F, každé 40 ks s dĺžkou 10 cm; na vývoj a skúšky. |
+| Breadboard a USB-C dátový kábel | Breadboard je súčasťou kitu a bol použitý pri testovaní; USB-C dátový kábel je použitá pomôcka mimo uvedenej objednávky. |
+| Arduino IDE, C/C++ | Arduino IDE bolo nainštalované a použité na testovacie sketche C/C++; finálny firmvér ešte neexistuje. |
 | FreeCAD, 3D tlač | Návrh a výroba krytu podľa skutočných rozmerov. |
 | Git, GitHub, Markdown | Verzovanie a projektová dokumentácia. |
 

@@ -8,8 +8,9 @@
 - MVP: kapacitný senzor V1.2, FireBeetle 2 ESP32-E DFR0654-F, LED a rezistor, nabíjateľná batéria a vlastný 3D tlačený kryt; cieľom je prenosnosť. Jednoduchú výmenu senzora navrhla AI ako voliteľné vylepšenie; o realizácii sa rozhodne pri návrhu krytu a montáži. Hranica sa predbežne nastavuje v kóde pri kalibrácii. Mobilná aplikácia, upozornenia a nastavenie cez BLE sú voliteľné rozšírenia s neoverenou realizovateľnosťou.
 - Vybraná batéria je Li-Pol 103450, označenie 3,7 V, 2000 mAh, ochranný obvod a PH2.0; pred pripojením overiť polaritu, nabíjací prúd a kompatibilitu. Overiť aj napätia senzora a ADC. Konkrétne komponenty a ich parametre treba potvrdiť podľa doručených kusov.
 - Predbežne meranie raz za 15 minút a bliknutie raz za 10 sekúnd na nezávislých časovačoch. Najprv overiť základnú funkciu, potom optimalizovať spotrebu. Rovnosť s hranicou sa predbežne považuje za suchý stav; smer porovnania určí kalibrácia.
-- K 24. 11. 2026 sú elektronické komponenty objednané z Techfun.sk a čaká sa na doručenie. Objednávka je 30,90 € za tovar a 2,99 € za dopravu Packetou, spolu 33,89 € vrátane DPH 6,34 €. Dva senzory V1.2: jeden pre prototyp, druhý ako rezerva alebo na porovnávacie merania.
-- Kompatibilita batérie, polarita konektora, nabíjací prúd a funkčnosť elektroniky ešte neboli fyzicky overené. Zapojenie, firmware, merania, testy a finálny CAD model ešte neboli realizované. AI vizuálny koncept nie je technický výkres. Stav pri ďalšej práci vždy over v súboroch a u používateľa.
+- K 1. 12. 2026 sú elektronické komponenty z Techfun.sk doručené. Objednávka je 30,90 € za tovar a 2,99 € za dopravu Packetou, spolu 33,89 € vrátane DPH 6,34 €. Dva senzory V1.2: jeden pre prototyp, druhý ako rezerva alebo na porovnávacie merania. Rezistor/LED kit obsahuje 400-bodové kontaktné pole.
+- Autor nastavil Arduino IDE, nahral program do ESP32, zapojil LED a senzor a vykonal E01/E02. LED blikala 1 s zapnutá a 1 s vypnutá; päť surových ADC hodnôt je 2545, 2533, 2539, 2540, 2545. Podmienky týchto hodnôt musí potvrdiť autor. Senzor bol vložený do pôdy, hodnoty z pôdy neboli dodané.
+- Batéria nebola pripojená; polarita, kompatibilita a nabíjací prúd nie sú overené. Kalibrácia, suchá hranica, automatické riadenie LED, finálny firmvér a CAD model neexistujú. Dva sketche v `project/firmware/experiments/` sú iba testy. AI vizuálny koncept nie je technický výkres.
 - Cena objednávky nie je výrobnou cenou jedného zariadenia: známa časť pre dosku, batériu a jeden senzor je 21,60 €; podiel materiálu zo sád, 3D tlač a prípadný dodatočný montážny materiál zatiaľ nie sú vyčíslené.
 
 ## Hlavný princíp projektu
@@ -23,6 +24,10 @@ Pri každej významnej aktivite primerane zaznamenaj:
 - Výsledky experimentov, získané znalosti a možnosti ďalšieho zlepšenia.
 
 Pracovné aktivity priebežne eviduj v príslušných častiach metodiky 7Ds. Zachovávaj relevantné fotografie, náčrty, merania a ďalšie dôkazy o postupe práce. Nevymýšľaj činnosti ani výsledky a jasne rozlišuj plánované, realizované a overené činnosti.
+
+Evidencia AI rozlišuje ChatGPT na konzultáciu a vzdelávanie a Codex na prácu s repozitárom; uvádzaj skutočné prompty alebo ich označ ako parafrázu, neznáme odpovede nevymýšľaj. Zaznamenávaj autora rozhodnutia, overenie a obmedzenia. Začiatočnícky návod je v `students/knowledge-contribution/tutorial/` pod projektovou inštanciou; jeho SVG sú ilustračné, nie fotografie. Piny, schémy a batériu treba overovať podľa konkrétnych dielov a výrobcu.
+
+Hlavným záznamom realizácie je D5: pri významnom kroku zachyť problém, neznalosť, otázku AI, dostupné vysvetlenie, fyzický postup, overenie a učenie. D1 eviduje priebeh práce a podrobnosti AI, D6 experimenty a výsledky, D7 znalosti. Návod v Knowledge Contribution je doplnkový materiál; samostatný Entry-Level Tutorial nie je potvrdenou požiadavkou vyučujúceho.
 
 ## Repozitár a školská štruktúra
 - Koreňové README školskej šablóny určuje sedem študentských výstupov v `content/docs/sk/sthdf/ST-059-IndikatorVlhkosti/students/`: About Me, Knowledge Contribution, Project Summary, Project Outcomes, Pitch Presentation, Final Presentation a Reflexia. Rozcestník je `students/index.md`.
@@ -43,6 +48,6 @@ Pracovné aktivity priebežne eviduj v príslušných častiach metodiky 7Ds. Za
 ## Ďalší postup
 1. Overiť s vyučujúcim pravidlá hodnotenia, termíny, odovzdanie a rozsah metodík; získať schválenie Summary.
 2. Požiadavky, porovnanie konkurencie, návrh, rozpočet objednávky a plán testov sú pripravené; náklady na tlač a montáž doplniť po ich zistení.
-3. Po doručení overiť kompatibilitu, zostaviť breadboard, implementovať firmware po schválení, kalibrovať a zdokumentovať skúšky.
+3. Potvrdiť podmienky hodnôt E02, vykonať kalibráciu a zdokumentovať ďalšie skúšky; pred pripojením batérie overiť polaritu a nabíjanie. Finálny firmvér pripraviť po schválení.
 4. Zmerať súčiastky, navrhnúť a vytlačiť kryt, zostaviť a overiť prototyp vrátane spotreby.
 5. Doplniť skutočné výsledky, návod, KNIFE, prezentácie a reflexiu. Zdieľanie, commit a push iba po súhlase.
